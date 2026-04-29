@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.contact.title">Kontakt | HYPERACTIVES</title>
+  <meta name="description" content="Kontakt für technische Projekte in Entwicklung, Integration und Betrieb." data-i18n-content="meta.contact.description">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="page-contact">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">HYPERACTIVES</a>
+      <nav class="nav">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="leistungen.html" data-i18n="nav.services">Leistungen</a>
+        <a href="leistungen.html#autodata" data-i18n="nav.autodata">Autodata</a>
+        <a href="heros.html" data-i18n="nav.heros">HEROS</a>
+        <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
+        <a href="impressum.html" data-i18n="nav.imprint">Impressum</a>
+        <a href="datenschutz.html" data-i18n="nav.privacy">Datenschutz</a>
+        <label class="visually-hidden" for="langSelect">Sprache waehlen</label>
+        <select id="langSelect" class="lang-select" aria-label="Sprache waehlen">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="pl">PL</option>
+          <option value="ro">RO</option>
+          <option value="fr">FR</option>
+          <option value="da">DA</option>
+          <option value="no">NO</option>
+          <option value="sv">SV</option>
+        </select>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container split">
+        <div>
+          <p class="eyebrow" data-i18n="contact2.eyebrow">Kontakt</p>
+          <h1 data-i18n="contact2.title">Projekt anfragen</h1>
+        </div>
+        <div>
+          <p class="lead contact-intro" data-i18n="contact2.text">Schreiben Sie uns kurz, worum es geht - wir melden uns direkt zur technischen Einschaetzung.</p>
+          <p class="contact-intro-followup" data-i18n="contact2.text2">Wir schnacken aber auch gerne ueber Gott und die Welt.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <h1 data-i18n="contact2.form.title">Kontaktformular</h1>
+          <form class="contact-form" action="mailto:info@hyperactives.de" method="post" enctype="text/plain">
+            <label for="name" data-i18n="contact2.form.name">Name</label>
+            <input id="name" name="name" type="text" required>
+
+            <label for="firma" data-i18n="contact2.form.company">Firma</label>
+            <input id="firma" name="firma" type="text">
+
+            <label for="email" data-i18n="contact2.form.email">E-Mail</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="nachricht" data-i18n="contact2.form.message">Nachricht</label>
+            <textarea id="nachricht" name="nachricht" rows="6" required></textarea>
+
+            <button class="btn btn-primary" type="submit" data-i18n="contact2.form.submit">Anfrage senden</button>
+          </form>
+          <p class="muted" style="margin-top:0.8rem;">
+            <span data-i18n="contact2.form.note.prefix">Beim Absenden wird Ihr lokal eingerichtetes E-Mail-Programm geoeffnet. Details dazu finden Sie in der</span>
+            <a href="datenschutz.html" data-i18n="contact2.form.note.link">Datenschutzerklaerung</a>.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3 data-i18n="contact2.card.1.title">Allgemein</h3>
+            <p><a href="mailto:info@hyperactives.de">info@hyperactives.de</a><br><a href="tel:+4942167379997">+49 421 67379997</a></p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="contact2.card.2.title">Support</h3>
+            <p><a href="mailto:support@hyperactives.de">support@hyperactives.de</a><br><a href="tel:+4942167379811">+49 421 67379811</a></p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="contact2.card.3.title">Office</h3>
+            <p><a href="mailto:office@hyperactives.de">office@hyperactives.de</a><br><span data-i18n="contact2.card.3.hours">Mo-Fr 08:00-18:00 Uhr</span></p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="contact2.card.4.title">Adresse</h3>
+            <p data-i18n="contact2.card.4.text">Auf dem Peterswerder 3, 28205 Bremen</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-nav">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="leistungen.html" data-i18n="nav.services">Leistungen</a>
+        <a href="leistungen.html#autodata" data-i18n="nav.autodata">Autodata</a>
+        <a href="heros.html" data-i18n="nav.heros">HEROS</a>
+        <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
+        <a href="impressum.html" data-i18n="nav.imprint">Impressum</a>
+        <a href="datenschutz.html" data-i18n="nav.privacy">Datenschutz</a>
+      </div>
+      <div class="footer-brand">HYPERACTIVES</div>
+      <div class="footer-meta" data-i18n="footer.rights"></div>
+      <div class="footer-meta" data-i18n="footer.location"></div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
